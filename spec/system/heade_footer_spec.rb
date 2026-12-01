@@ -13,7 +13,7 @@ RSpec.describe 'header and footer', type: :system, js: true do
 
   it 'shows the accessibility and diversity links in the footer' do
     visit '/'
-    expect(page).to have_link "Accessibility", href: "https://accessibility.princeton.edu/help"
-    expect(page).to have_link "Diversity & Non-Discrimination", href: "https://inclusive.princeton.edu/about/our-commitment-equal-opportunity-and-non-discrimination"
-  end 
+    expect(page).to have_link 'Accessibility', href: 'https://accessibility.princeton.edu/help'
+    expect(page).to have_link 'Diversity & Non-Discrimination', href: 'https://inclusive.princeton.edu/about/our-commitment-equal-opportunity-and-non-discrimination'
+  end
 end
