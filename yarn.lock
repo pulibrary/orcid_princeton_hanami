@@ -404,7 +404,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"core-js@npm:^3.8.3":
+"core-js@npm:^3.51.0":
   version: 3.51.0
   resolution: "core-js@npm:3.51.0"
   checksum: 10c0/1c10402cb9e8748c17327a68ba7a69e535d125cc81b63261506400681bdd814c6267c55fbc51fafd71d3094dcb25f5f41cc1bc5caba6a15118c73aec9653dd3b
@@ -643,17 +643,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lux-design-system@npm:^7.15.2":
-  version: 7.15.2
-  resolution: "lux-design-system@npm:7.15.2"
+"lux-design-system@npm:^7.17.0":
+  version: 7.17.0
+  resolution: "lux-design-system@npm:7.17.0"
   dependencies:
-    core-js: "npm:^3.8.3"
+    core-js: "npm:^3.51.0"
     register-service-worker: "npm:^1.7.2"
-    tar: "npm:^7.5.21"
+    tar: "npm:^7.5.23"
     v-calendar: "npm:^3.1.2"
     vue-draggable-plus: "npm:^0.3.5"
     vue3-cookies: "npm:^1.0.6"
-  checksum: 10c0/3a3a1293f49aa2f1a0c802ec55701ba1c9ea4ffa84c60a6aa105bd421c8e9128dd56bb2a0d10dcd539c4c5c0668276a51cdb1bc5c0a6011ccce60299a7dbf1b6
+  checksum: 10c0/3058abf269fcf769ad0f52d9cfe220d7172523035d72874f83180afd3363b69b56567c0a498d89a847d259c91e3e6b5ad7844d5116d4e2b34503c84aa412a532
   languageName: node
   linkType: hard
 
@@ -719,7 +719,7 @@ __metadata:
     esbuild-plugin-vue3: "npm:^0.5.1"
     glob: "npm:^14.0.3"
     hanami-assets: "npm:^3.0.0"
-    lux-design-system: "npm:^7.15.2"
+    lux-design-system: "npm:^7.17.0"
     minimatch: "npm:^11.0.4"
     prettier: "npm:^3.9.10"
     vue: "npm:^3.5.44"
@@ -795,16 +795,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.5.21":
-  version: 7.5.22
-  resolution: "tar@npm:7.5.22"
+"tar@npm:^7.5.23":
+  version: 7.5.24
+  resolution: "tar@npm:7.5.24"
   dependencies:
     "@isaacs/fs-minipass": "npm:^4.0.0"
     chownr: "npm:^3.0.0"
     minipass: "npm:^7.1.2"
     minizlib: "npm:^3.1.0"
     yallist: "npm:^5.0.0"
-  checksum: 10c0/1311f6be85a8157ac4c9147bae43e13923d2a1aae15e4aa1bd5239e4e03d2cf53cfe103dde7f35832fbb4c938b042856bc8e9a0afd29abd05e2d1608788c4fea
+  checksum: 10c0/6e9b955e6af05fdabf0400cd166f45795c7595657906a9afb1a86fe94a491936e1a7c1d068ec9ab8145db0fea66f0294db0a23f2e0183124d110df450f154275
   languageName: node
   linkType: hard
 
